@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Maven build output
+FidESPN_Proyecto/target/
+
+# Archives and IDE metadata
+*.zip
+*.iml
+.idea/
